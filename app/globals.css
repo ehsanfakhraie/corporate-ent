@@ -25,7 +25,7 @@ body {
     linear-gradient(90deg, rgba(33, 69, 57, 0.022) 1px, transparent 1px),
     var(--paper);
   background-size: 32px 32px;
-  font-family: Vazirmatn, IRANSansX, "Segoe UI", Tahoma, sans-serif;
+  font-family: "Vazirmatn Variable", Vazirmatn, Tahoma, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
