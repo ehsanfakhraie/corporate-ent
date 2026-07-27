@@ -1,0 +1,12 @@
+.git
+.next
+.playwright-cli
+node_modules
+output
+coverage
+.env
+.env.local
+.env.*.local
+*.log
+docs/*.pdf
+README.md
