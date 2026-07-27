@@ -474,10 +474,6 @@ export function QuestionnaireFlow() {
           </div>
 
           <article className="question-card" key={currentQuestion.id}>
-            <div className="question-meta">
-              <span>{currentQuestion.sectionTitle.replace(/^بخش (اول|دوم):\s*/, "")}</span>
-              <small>{currentQuestion.dimensionLabel}</small>
-            </div>
             <h1>{currentQuestion.text}</h1>
             <p className="question-prompt">این گزاره تا چه اندازه درباره سازمان شما درست است؟</p>
 
@@ -574,11 +570,6 @@ export function QuestionnaireFlow() {
           )}
           <small className="hero-note">پاسخ درست یا غلطی وجود ندارد؛ برداشت واقعی شما مهم است.</small>
         </div>
-      </section>
-      <section className="dimension-strip" aria-label="ابعاد ارزیابی">
-        {questionnaire.dimensions.map((dimension, index) => (
-          <span key={dimension.id}><i>{persianNumber(index + 1)}</i>{dimension.label}</span>
-        ))}
       </section>
     </AppShell>
   );
